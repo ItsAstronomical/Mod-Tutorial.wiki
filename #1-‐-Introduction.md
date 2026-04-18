@@ -1,0 +1,37 @@
+I started releasing the previous mod tutorial over 3 years ago. While I’m sure it’s had a positive impact on modding, it’s laughably outdated, and I can see it when people run into modding issues. The fact that I posted it on Reddit and hosted it on my website meant that no one else could contribute to it. This mod tutorial, by design, is intended to be future-proof, since it can always be forked and edited as needed. If you know how to mod and want to contribute to this, by all means, make a pull request!
+
+I also want to mention that most of the earlier content was written long before StrawberryMaster released their own version of the Code 1 and Code 2 tools. I have gone back and edited stuff to account for that, and I would highly recommend you use it. While you won't be able to do everything with a GUI interface, the tool has gotten advanced enough that it solves most basic needs. The link to it can be found here: https://strawberrymaster.github.io/tct-mod-tool/
+
+If you’re new to modding, you’ll need to read from the beginning and read along. I'll be setting everything up here in this order for a reason. 
+
+# What You’ll Need
+
+If you’re going to begin to make a Campaign Trail mod, you will need the following things. 
+
+* First, you’ll undoubtedly need a text editor of some kind. My recommendation is [Visual Studio Code by Microsoft](https://code.visualstudio.com/Download) - of course, [Sublime Text](https://www.sublimetext.com/) and [Notepad++](https://notepad-plus-plus.org/) are also acceptable choices if those are what you prefer. My only advice is to not use anything like Google Docs or use the built-in notepad function. Neither of those apps are built for writing code. 
+  * If you are using Visual Studio Code, I’d also recommend setting the files so that your code will be displayed as JavaScript. This will help you find any syntax errors (which, for those wondering, a syntax error is essentially like a spelling error for the code).
+* Of course, you also need Internet access, though given that you’re reading this over the Internet, I’m going to assume that you have Internet access. The tutorial will also use Jet’s Tools. Both of these tools go hand-in-hand, and they are great for covering the bases of modding. Of course, this tutorial will also cover the more advanced types of things. You should also, when modding, use a device that you have full control over and save files to. So, like your own laptop or something, rather than a public library computer, if possible.
+  * [StrawberryMaster's for kof Jet's Code 1 Tool can be found here](https://strawberrymaster.github.io/tct-mod-tool/code1.html), while [their fork of Jet's Code 2 Tool can be found here](https://strawberrymaster.github.io/tct-mod-tool/). Bookmark these sites - you'll be coming back to them, a lot!
+  * While in theory, you could probably make a mod on an iPad or other mobile device, I highly recommend you do not do that. You’ll give yourself far too many headaches. My best advice in that situation is to find someone capable of coding, and if you can do the writing, perhaps they can do the coding.
+* You should also have some place to store your writing/outline. You can use a text file or Google Docs, or even keep it all in your head. It doesn't matter that much how, it's all up to what works best for you. 
+* You'll need some kind of place to host the images for your mod. Imgur is usually a standard choice, but people have had issues with the site in the past. The most used image hosting sites, in addition to Imgur, are [PostImage](https://postimg.cc/McYn4GBH) and [Catbox.moe](https://catbox.moe/). You could also host the images on a GitHub repository. 
+  * While you could just technically grab an existing URL, like a Wikipedia portrait, you won't be able to control the image, which risks getting squished by the game, which prefers set sizes. Below is a before and after, one where I just used the raw image URL from Google, and another where I cropped the image and reuploaded it. See how #2 looks better?
+<img src="https://raw.githubusercontent.com/ItsAstronomical/Mod-Tutorial/refs/heads/main/assets/crop1.png" width="600">
+<img src="https://raw.githubusercontent.com/ItsAstronomical/Mod-Tutorial/refs/heads/main/assets/crop2.png" width="600">
+
+## Concept and Scope
+
+Before I begin to break down how the engine works, the best advice I can give is to make a mod you want to make. There will probably be quite a few times you’ll get tired of working - while this guide seeks to ease the process, you’re going to have to put in work. Make something you find interesting, fun, and engaging. If you have something to say with a TCT mod, say it.
+
+An important part of this step is, of course, research. My best advice is to access online libraries like JSTOR and other places to find good reads. Or, go to your local library! Libraries are awesome sources of literature. Of course, for those willing to sail the seas of piracy, there are probably many options I can't list here for legal reasons. If you do go that route (if you have no idea what you're doing, then you shouldn't), just remember to stay safe. Don't run or download anything that looks suspicious. 
+
+# Code 1 and Code 2 Breakdown
+
+In short, when you’re modding The Campaign Trail, you’re essentially putting new content on top of the old one. You may have noticed when viewing mod release posts that a lot of the Codes are divided into "Code 1" and "Code 2". This is largely a byproduct of how the modding scene originally worked before New Campaign Trail - essentially, you would have your browser console opened up, you’d paste in the Code one, go through the intro, and then paste in the Code two upon seeing question one. This has led to a big issue where a lot of people believe that the scope and size of each of these “Codes” are equal - they are not. You can make a Code 1 fairly easily, but to finish your Code 2, you’ll need to put in much more time and effort. So what does each code cover? 
+
+* Code 1 handles everything before you see Question 1. This includes, but it’s not limited to, the candidates and running mates in a mod, possible election scenarios that you can see, global settings such as your question count, the theme of the mod, the code to track which scenarios contain which candidates, and the possible candidate/running mate combinations. 
+* Code 2, on the other hand, contains and covers just about everything else. Your questions, your answers, your answer affects, the issues, issue scoring, the list of states, your margins, endings, Choose Your Own Adventure, and everything related to the things I just said. Both in terms of the time it will take you to finish creating it and the length in terms of text, Code 2 is undoubtedly larger than Code 1. Code 1 is essentially making a title screen for a video game and some basic settings. The stuff people really are here for is in the Code 2.
+
+Each different candidate-running mate matchup will have its own Code 2. So, for example, my 2024 mod has 2 playable candidates, and 4 running mates on each side. So there are 8 Code 2 files in total.
+
+Now that you understand how things work, the next page will cover making a Code 1.
