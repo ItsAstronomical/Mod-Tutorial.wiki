@@ -10,7 +10,8 @@ tooltipList = [
 ```
 Later, it'll show up like this. You can choose to add images or remove them as needed.
 
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/f1c0a54f-e37e-497b-84fb-2a292574e895" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/1776f739-4323-42b9-be48-63e8cabeac75" />
+
 
 From here, you'll also add this long line of code to your Code 1. What this does is set up the styling code to change the appearance of text that requires a tooltip. Right now, I have the tooltips' highlight set as small dotted lines below the text, but you can edit the highlight by finding   ```.inner_window_question h3 .mytooltip``` and ```.mytooltip``` and replacing ```border-bottom: 1px dotted #2d2c3a;``` with ```background-color: lightskyblue;```, for example.
 
